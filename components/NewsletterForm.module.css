@@ -1,0 +1,93 @@
+.form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.4rem;
+  background: rgba(251, 246, 238, 0.07);
+  border: 1px solid rgba(251, 246, 238, 0.16);
+  border-radius: 999px;
+  padding: 0.3rem 0.3rem 0.3rem 0.95rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.row:focus-within {
+  border-color: rgba(232, 163, 61, 0.7);
+  background: rgba(251, 246, 238, 0.1);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.45rem 0;
+}
+
+.input::placeholder {
+  color: rgba(251, 246, 238, 0.4);
+}
+
+.input:focus {
+  outline: none;
+}
+
+.submit {
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.55rem 1.1rem;
+  background: var(--marigold);
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.submit:hover:not(:disabled) {
+  background: #f2b455;
+  transform: translateY(-1px);
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.hint {
+  font-size: 0.75rem;
+  color: var(--on-dark-faint);
+  padding-left: 0.9rem;
+}
+
+.error {
+  font-size: 0.8rem;
+  color: var(--on-dark);
+  background: rgba(192, 80, 47, 0.35);
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+  width: fit-content;
+}
+
+.done {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--cream);
+  background: rgba(232, 163, 61, 0.14);
+  border: 1px solid rgba(232, 163, 61, 0.35);
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+}
+
+.done span {
+  color: var(--marigold);
+  font-weight: 700;
+}

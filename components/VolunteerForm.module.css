@@ -1,0 +1,48 @@
+.form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.note {
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+
+.done {
+  display: grid;
+  justify-items: start;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+}
+
+.tick {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--marigold);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.done p {
+  color: var(--ink-soft);
+  max-width: 46ch;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 560px) {
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,148 @@
+.masthead {
+  padding-top: clamp(2.25rem, 5vw, 4rem);
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.mastheadInner {
+  display: grid;
+  gap: 1.1rem;
+  max-width: 60rem;
+}
+
+.pageTitle {
+  font-size: clamp(2.6rem, 6.2vw, 4.8rem);
+  max-width: 16ch;
+}
+
+.pageLede {
+  font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 54ch;
+}
+
+.jumpRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+.jump {
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.jump:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--cream);
+}
+
+.programSection {
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
+
+.programRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.reversed .imageCol {
+  order: 2;
+}
+
+.imageCol {
+  min-width: 0;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.copyCol {
+  display: grid;
+  gap: 0.85rem;
+  align-content: start;
+}
+
+.index {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--clay);
+}
+
+.metaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.detail {
+  font-size: 0.96rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+  max-width: 52ch;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+  margin-top: 0.4rem;
+}
+
+.cta {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+.ctaInner {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: clamp(1.35rem, 4vw, 3.25rem);
+  background: var(--cream-deep);
+  border-radius: var(--radius-lg);
+}
+
+.ctaText {
+  color: var(--ink-soft);
+  max-width: 46ch;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .programRow {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+  .reversed .imageCol {
+    order: 0;
+  }
+  .pageTitle {
+    max-width: none;
+  }
+}
